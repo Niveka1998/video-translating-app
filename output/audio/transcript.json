@@ -1,0 +1,197 @@
+[
+  {
+    "start": 0.0,
+    "end": 23.88,
+    "text": "The rod of a hydraulic cylinder is typically provided with a rod coating as standard."
+  },
+  {
+    "start": 23.88,
+    "end": 26.92,
+    "text": "This is done for the following reasons."
+  },
+  {
+    "start": 26.92,
+    "end": 35.72,
+    "text": "Good running properties, meaning low friction, preventing leakage in conjunction with the existing rod seal."
+  },
+  {
+    "start": 35.72,
+    "end": 39.64,
+    "text": "Resistance to external influences such as corrosion."
+  },
+  {
+    "start": 39.64,
+    "end": 46.44,
+    "text": "In this part of the module, we will discuss the most common rod coatings."
+  },
+  {
+    "start": 46.44,
+    "end": 52.68000000000001,
+    "text": "The traditionally well known and still most commonly used rod coating is the nickel chrome layer."
+  },
+  {
+    "start": 52.68,
+    "end": 59.04,
+    "text": "First, a relatively soft base nickel layer is applied through a chemical process."
+  },
+  {
+    "start": 59.04,
+    "end": 63.24,
+    "text": "The purpose of this is to create a layer that is as non-porous as possible"
+  },
+  {
+    "start": 63.24,
+    "end": 69.2,
+    "text": "to prevent salts from penetrating to the base material which could otherwise lead to blistering."
+  },
+  {
+    "start": 69.2,
+    "end": 75.0,
+    "text": "The thickness of the nickel layer can vary but is often in the order of 60 microns."
+  },
+  {
+    "start": 75.0,
+    "end": 79.03999999999999,
+    "text": "A second chemical process is required to apply the chrome layer."
+  },
+  {
+    "start": 79.03999999999999,
+    "end": 82.16,
+    "text": "Chrome is hard and wear resistant."
+  },
+  {
+    "start": 82.16,
+    "end": 88.47999999999999,
+    "text": "The thickness of this layer can also vary but is often in the order of 40 microns."
+  },
+  {
+    "start": 88.47999999999999,
+    "end": 92.96,
+    "text": "For this chrome layer, chromium 6 is used as the material."
+  },
+  {
+    "start": 92.96,
+    "end": 98.03999999999999,
+    "text": "Due to the potential negative effects of the chemical processing of this material on human health,"
+  },
+  {
+    "start": 98.03999999999999,
+    "end": 104.32,
+    "text": "chromium 6 will eventually be banned in the European Union."
+  },
+  {
+    "start": 104.32,
+    "end": 108.96,
+    "text": "A nickel chrome layer is not 100% free of pores."
+  },
+  {
+    "start": 108.96000000000001,
+    "end": 114.52000000000001,
+    "text": "Small holes in the coating allow for example seawater to slowly penetrate to the base material"
+  },
+  {
+    "start": 114.52000000000001,
+    "end": 117.68,
+    "text": "which can ultimately result in corrosion."
+  },
+  {
+    "start": 117.68,
+    "end": 121.64000000000001,
+    "text": "For humid environments, particularly in the offshore and dredging industries"
+  },
+  {
+    "start": 121.64000000000001,
+    "end": 131.08,
+    "text": "but also in the civil industry for locks, other rod coatings have been developed."
+  },
+  {
+    "start": 131.08,
+    "end": 135.92000000000002,
+    "text": "The most common alternative coating is based on ceramic material."
+  },
+  {
+    "start": 135.92000000000002,
+    "end": 143.00000000000003,
+    "text": "The ceramic material here consists of powders of aluminium and or titanium oxide."
+  },
+  {
+    "start": 143.00000000000003,
+    "end": 149.60000000000002,
+    "text": "The powder is applied to the base material in a layer thickness of approximately 100 to 160 microns"
+  },
+  {
+    "start": 149.60000000000002,
+    "end": 154.28000000000003,
+    "text": "by introducing the powder into a very hot spray nozzle."
+  },
+  {
+    "start": 154.28000000000003,
+    "end": 158.76000000000002,
+    "text": "Here we show several of these spray nozzle principles."
+  },
+  {
+    "start": 158.76000000000002,
+    "end": 163.32000000000002,
+    "text": "Plasma spraying."
+  },
+  {
+    "start": 163.32,
+    "end": 168.23999999999998,
+    "text": "HVOF spraying."
+  },
+  {
+    "start": 168.23999999999998,
+    "end": 172.12,
+    "text": "Laser cladding."
+  },
+  {
+    "start": 172.12,
+    "end": 178.07999999999998,
+    "text": "After this spraying process, the layer must be sanded."
+  },
+  {
+    "start": 178.07999999999998,
+    "end": 183.79999999999998,
+    "text": "Because the ceramic layer has a less smooth structure compared to the very smooth chrome layer,"
+  },
+  {
+    "start": 183.79999999999998,
+    "end": 187.24,
+    "text": "different types of seals must be used."
+  },
+  {
+    "start": 187.24,
+    "end": 193.84,
+    "text": "In practice it has been found that even a ceramic layer is not 100% free of pores"
+  },
+  {
+    "start": 193.84,
+    "end": 197.8,
+    "text": "which means that corrosion can still occur under very severe conditions."
+  },
+  {
+    "start": 197.8,
+    "end": 205.88,
+    "text": "To achieve 100% pore-free protection it is also possible to apply a metallic stainless layer to the rod."
+  },
+  {
+    "start": 205.88,
+    "end": 212.28,
+    "text": "Here too a metal layer in powder form is used but this time in a type of welding process"
+  },
+  {
+    "start": 212.36,
+    "end": 218.36,
+    "text": "that creates a relatively thick top layer with a significant amount of heat input."
+  },
+  {
+    "start": 218.36,
+    "end": 222.28,
+    "text": "The stainless layer can also be applied using laser cladding."
+  },
+  {
+    "start": 222.28,
+    "end": 228.96,
+    "text": "In this case only layers of about 300 microns are needed with much less heat input."
+  }
+]

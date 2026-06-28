@@ -1,0 +1,1338 @@
+[
+  {
+    "slide_index": 1,
+    "path": "output/slides\\slide_001.png",
+    "start": 13.0,
+    "end": 14.5,
+    "blocks": [
+      {
+        "text": "Module Cylinders\nCollege, stang deklagen",
+        "x": 460,
+        "y": 340,
+        "w": 377,
+        "h": 90,
+        "lines": 2
+      }
+    ]
+  },
+  {
+    "slide_index": 2,
+    "path": "output/slides\\slide_002.png",
+    "start": 14.5,
+    "end": 16.3,
+    "blocks": [
+      {
+        "text": "Module Cylinders\nCollege, stang deklagen",
+        "x": 460,
+        "y": 339,
+        "w": 377,
+        "h": 91,
+        "lines": 2
+      }
+    ]
+  },
+  {
+    "slide_index": 3,
+    "path": "output/slides\\slide_003.png",
+    "start": 16.3,
+    "end": 17.8,
+    "blocks": [
+      {
+        "text": "Module Cylinders\nCollege, stang deklagen",
+        "x": 460,
+        "y": 340,
+        "w": 376,
+        "h": 89,
+        "lines": 2
+      }
+    ]
+  },
+  {
+    "slide_index": 4,
+    "path": "output/slides\\slide_004.png",
+    "start": 17.8,
+    "end": 44.867,
+    "blocks": [
+      {
+        "text": "Cylinder, stang deklagen",
+        "x": 158,
+        "y": 26,
+        "w": 519,
+        "h": 43,
+        "lines": 1
+      },
+      {
+        "text": "Goede loop eigenschappen",
+        "x": 819,
+        "y": 169,
+        "w": 423,
+        "h": 24,
+        "lines": 1
+      },
+      {
+        "text": "Voorkomen lekkage\nvan",
+        "x": 817,
+        "y": 269,
+        "w": 383,
+        "h": 32,
+        "lines": 2
+      },
+      {
+        "text": "Weerstand corrosie\ntegen",
+        "x": 817,
+        "y": 375,
+        "w": 408,
+        "h": 32,
+        "lines": 2
+      }
+    ]
+  },
+  {
+    "slide_index": 5,
+    "path": "output/slides\\slide_005.png",
+    "start": 44.867,
+    "end": 52.533,
+    "blocks": [
+      {
+        "text": "Cylinder, stang deklagen",
+        "x": 158,
+        "y": 26,
+        "w": 519,
+        "h": 43,
+        "lines": 1
+      },
+      {
+        "text": "Nikkel Chroom laag",
+        "x": 737,
+        "y": 94,
+        "w": 334,
+        "h": 31,
+        "lines": 1
+      },
+      {
+        "text": "Basis materiaal stang",
+        "x": 132,
+        "y": 421,
+        "w": 340,
+        "h": 32,
+        "lines": 1
+      }
+    ]
+  },
+  {
+    "slide_index": 6,
+    "path": "output/slides\\slide_006.png",
+    "start": 52.533,
+    "end": 54.033,
+    "blocks": [
+      {
+        "text": "Cylinder, stang deklagen",
+        "x": 158,
+        "y": 26,
+        "w": 519,
+        "h": 43,
+        "lines": 1
+      },
+      {
+        "text": "Nikkel Chroom laag",
+        "x": 737,
+        "y": 93,
+        "w": 335,
+        "h": 33,
+        "lines": 1
+      },
+      {
+        "text": "Chemische methode",
+        "x": 736,
+        "y": 170,
+        "w": 323,
+        "h": 24,
+        "lines": 1
+      },
+      {
+        "text": "Nikkel als basis\nzachte laag\n_poreusvrij\nnabehandeling slijpen",
+        "x": 737,
+        "y": 247,
+        "w": 384,
+        "h": 147,
+        "lines": 4
+      },
+      {
+        "text": "Basis materiaal stang",
+        "x": 132,
+        "y": 421,
+        "w": 340,
+        "h": 32,
+        "lines": 1
+      }
+    ]
+  },
+  {
+    "slide_index": 7,
+    "path": "output/slides\\slide_007.png",
+    "start": 54.033,
+    "end": 75.433,
+    "blocks": [
+      {
+        "text": "Cylinder, stang deklagen",
+        "x": 158,
+        "y": 26,
+        "w": 519,
+        "h": 43,
+        "lines": 1
+      },
+      {
+        "text": "Nikkel Chroom laag",
+        "x": 737,
+        "y": 93,
+        "w": 335,
+        "h": 33,
+        "lines": 1
+      },
+      {
+        "text": "Chemische methode",
+        "x": 736,
+        "y": 170,
+        "w": 323,
+        "h": 24,
+        "lines": 1
+      },
+      {
+        "text": "Nikkel als basis\nzachte laag\n_poreusvrij\nslijpen",
+        "x": 737,
+        "y": 247,
+        "w": 384,
+        "h": 147,
+        "lines": 4
+      },
+      {
+        "text": "Basis materiaal stang",
+        "x": 132,
+        "y": 421,
+        "w": 340,
+        "h": 32,
+        "lines": 1
+      }
+    ]
+  },
+  {
+    "slide_index": 8,
+    "path": "output/slides\\slide_008.png",
+    "start": 75.433,
+    "end": 78.2,
+    "blocks": [
+      {
+        "text": "Cylinder, stang deklagen",
+        "x": 158,
+        "y": 26,
+        "w": 519,
+        "h": 43,
+        "lines": 1
+      },
+      {
+        "text": "Nikkel Chroom laag",
+        "x": 737,
+        "y": 93,
+        "w": 335,
+        "h": 33,
+        "lines": 1
+      },
+      {
+        "text": "Chemische methode",
+        "x": 736,
+        "y": 170,
+        "w": 323,
+        "h": 24,
+        "lines": 1
+      },
+      {
+        "text": "Chroom laag 40 (micron)",
+        "x": 180,
+        "y": 203,
+        "w": 415,
+        "h": 32,
+        "lines": 1
+      },
+      {
+        "text": "Nikkel als basis\nzachte laag\n_poreusvrij\nslijpen",
+        "x": 737,
+        "y": 247,
+        "w": 384,
+        "h": 147,
+        "lines": 4
+      },
+      {
+        "text": "Basis materiaal stang",
+        "x": 132,
+        "y": 421,
+        "w": 340,
+        "h": 32,
+        "lines": 1
+      },
+      {
+        "text": "Toplaag chroom\nharde laag\nslijtvast\nslijpen",
+        "x": 735,
+        "y": 439,
+        "w": 386,
+        "h": 147,
+        "lines": 4
+      }
+    ]
+  },
+  {
+    "slide_index": 9,
+    "path": "output/slides\\slide_009.png",
+    "start": 78.2,
+    "end": 102.9,
+    "blocks": [
+      {
+        "text": "Cylinder, stang deklagen",
+        "x": 158,
+        "y": 26,
+        "w": 519,
+        "h": 43,
+        "lines": 1
+      },
+      {
+        "text": "Nikkel Chroom laag",
+        "x": 737,
+        "y": 93,
+        "w": 335,
+        "h": 33,
+        "lines": 1
+      },
+      {
+        "text": "Chemische methode",
+        "x": 736,
+        "y": 170,
+        "w": 323,
+        "h": 24,
+        "lines": 1
+      },
+      {
+        "text": "Chroom laag 40 (micron)",
+        "x": 180,
+        "y": 202,
+        "w": 415,
+        "h": 33,
+        "lines": 1
+      },
+      {
+        "text": "Nikkel als basis\nzachte laag\n_poreusvrij\nslijpen",
+        "x": 737,
+        "y": 247,
+        "w": 384,
+        "h": 147,
+        "lines": 4
+      },
+      {
+        "text": "Basis materiaal stang",
+        "x": 132,
+        "y": 421,
+        "w": 340,
+        "h": 32,
+        "lines": 1
+      },
+      {
+        "text": "Toplaag chroom\nharde laag\nslijtvast\nslijpen",
+        "x": 735,
+        "y": 439,
+        "w": 386,
+        "h": 147,
+        "lines": 4
+      }
+    ]
+  },
+  {
+    "slide_index": 10,
+    "path": "output/slides\\slide_010.png",
+    "start": 102.9,
+    "end": 128.8,
+    "blocks": [
+      {
+        "text": "Cylinder, stang deklagen",
+        "x": 158,
+        "y": 26,
+        "w": 519,
+        "h": 43,
+        "lines": 1
+      }
+    ]
+  },
+  {
+    "slide_index": 11,
+    "path": "output/slides\\slide_011.png",
+    "start": 128.8,
+    "end": 130.3,
+    "blocks": [
+      {
+        "text": "Cylinder, stang deklagen",
+        "x": 158,
+        "y": 26,
+        "w": 519,
+        "h": 43,
+        "lines": 1
+      },
+      {
+        "text": "Keramische laag,\nAluminium Titanium oxides\nen\nPoeder hoge temperatuur\nporeus vrij\nHarde slijtvaste laag\nafdichtingen\ntype",
+        "x": 83,
+        "y": 124,
+        "w": 533,
+        "h": 234,
+        "lines": 8
+      }
+    ]
+  },
+  {
+    "slide_index": 12,
+    "path": "output/slides\\slide_012.png",
+    "start": 130.3,
+    "end": 157.9,
+    "blocks": [
+      {
+        "text": "Cylinder, stang deklagen",
+        "x": 158,
+        "y": 26,
+        "w": 519,
+        "h": 43,
+        "lines": 1
+      },
+      {
+        "text": "Keramische laag,\nAluminium Titanium oxides\n*_ en\nPoeder hoge temperatuur\nNagenoeg poreus vrij\nslijtvaste laag\nAnder type afdichtingen",
+        "x": 81,
+        "y": 123,
+        "w": 535,
+        "h": 236,
+        "lines": 7
+      }
+    ]
+  },
+  {
+    "slide_index": 13,
+    "path": "output/slides\\slide_013.png",
+    "start": 157.9,
+    "end": 159.4,
+    "blocks": [
+      {
+        "text": "Cylinder, stang deklagen",
+        "x": 158,
+        "y": 26,
+        "w": 519,
+        "h": 43,
+        "lines": 1
+      },
+      {
+        "text": "Keramische laag,\nTitanium oxides\nen",
+        "x": 83,
+        "y": 123,
+        "w": 533,
+        "h": 75,
+        "lines": 3
+      },
+      {
+        "text": "Bron: Griekspoor\nWaterkoeling\nPoederinjector Werkstuk\nPlasmastraal\nInslag deeltjes",
+        "x": 634,
+        "y": 171,
+        "w": 537,
+        "h": 193,
+        "lines": 5
+      },
+      {
+        "text": "stroom\nPlasma spuiten",
+        "x": 146,
+        "y": 367,
+        "w": 467,
+        "h": 55,
+        "lines": 2
+      },
+      {
+        "text": "Poederdeeltjes",
+        "x": 838,
+        "y": 483,
+        "w": 166,
+        "h": 31,
+        "lines": 1
+      },
+      {
+        "text": "plasma gas",
+        "x": 142,
+        "y": 505,
+        "w": 129,
+        "h": 23,
+        "lines": 1
+      },
+      {
+        "text": "smelten versnellen",
+        "x": 801,
+        "y": 516,
+        "w": 238,
+        "h": 18,
+        "lines": 1
+      }
+    ]
+  },
+  {
+    "slide_index": 14,
+    "path": "output/slides\\slide_014.png",
+    "start": 159.4,
+    "end": 160.9,
+    "blocks": [
+      {
+        "text": "Cylinder, stang deklagen",
+        "x": 158,
+        "y": 26,
+        "w": 519,
+        "h": 43,
+        "lines": 1
+      },
+      {
+        "text": "Keramische laag,\nTitanium oxides\nen",
+        "x": 83,
+        "y": 123,
+        "w": 533,
+        "h": 74,
+        "lines": 3
+      },
+      {
+        "text": "Bron: Griekspoor\nWaterkoeling\nPoedertoevoer",
+        "x": 290,
+        "y": 171,
+        "w": 879,
+        "h": 109,
+        "lines": 3
+      },
+      {
+        "text": "Poederinjector Werkstuk\nEM",
+        "x": 644,
+        "y": 240,
+        "w": 527,
+        "h": 50,
+        "lines": 2
+      },
+      {
+        "text": "hd",
+        "x": 77,
+        "y": 293,
+        "w": 12,
+        "h": 35,
+        "lines": 1
+      },
+      {
+        "text": "Plasmastraal",
+        "x": 841,
+        "y": 294,
+        "w": 143,
+        "h": 18,
+        "lines": 1
+      },
+      {
+        "text": "koeling\nBd",
+        "x": 145,
+        "y": 312,
+        "w": 175,
+        "h": 55,
+        "lines": 2
+      },
+      {
+        "text": "Inslag deeltjes",
+        "x": 912,
+        "y": 340,
+        "w": 174,
+        "h": 24,
+        "lines": 1
+      },
+      {
+        "text": "stroom\nPI asma spuiten",
+        "x": 146,
+        "y": 367,
+        "w": 467,
+        "h": 56,
+        "lines": 2
+      },
+      {
+        "text": "Poederdeeltjes",
+        "x": 838,
+        "y": 483,
+        "w": 166,
+        "h": 31,
+        "lines": 1
+      },
+      {
+        "text": "plasma",
+        "x": 142,
+        "y": 505,
+        "w": 79,
+        "h": 23,
+        "lines": 1
+      },
+      {
+        "text": "smelten versnellen\nKathode",
+        "x": 648,
+        "y": 516,
+        "w": 391,
+        "h": 34,
+        "lines": 2
+      }
+    ]
+  },
+  {
+    "slide_index": 15,
+    "path": "output/slides\\slide_015.png",
+    "start": 160.9,
+    "end": 162.4,
+    "blocks": [
+      {
+        "text": "Cylinder, stang deklagen",
+        "x": 158,
+        "y": 26,
+        "w": 519,
+        "h": 43,
+        "lines": 1
+      },
+      {
+        "text": "Keramische laag,\nTitanium oxides\nen",
+        "x": 83,
+        "y": 123,
+        "w": 533,
+        "h": 74,
+        "lines": 3
+      },
+      {
+        "text": "Bron: Griekspoor\nWaterkoeling\nPoedertoevoer",
+        "x": 290,
+        "y": 171,
+        "w": 879,
+        "h": 108,
+        "lines": 3
+      },
+      {
+        "text": "Poederinjector Werkstuk\nEM",
+        "x": 644,
+        "y": 240,
+        "w": 527,
+        "h": 50,
+        "lines": 2
+      },
+      {
+        "text": "hd",
+        "x": 77,
+        "y": 293,
+        "w": 12,
+        "h": 36,
+        "lines": 1
+      },
+      {
+        "text": "Plasmastraal",
+        "x": 841,
+        "y": 294,
+        "w": 143,
+        "h": 18,
+        "lines": 1
+      },
+      {
+        "text": "koeling\nOe",
+        "x": 145,
+        "y": 312,
+        "w": 175,
+        "h": 54,
+        "lines": 2
+      },
+      {
+        "text": "Inslag deeltjes",
+        "x": 912,
+        "y": 340,
+        "w": 174,
+        "h": 24,
+        "lines": 1
+      },
+      {
+        "text": "md\nstroom\nCl Plasma spuiten",
+        "x": 146,
+        "y": 365,
+        "w": 467,
+        "h": 71,
+        "lines": 3
+      },
+      {
+        "text": "Poederdeeltjes",
+        "x": 838,
+        "y": 483,
+        "w": 166,
+        "h": 32,
+        "lines": 1
+      },
+      {
+        "text": "plasma",
+        "x": 142,
+        "y": 505,
+        "w": 79,
+        "h": 23,
+        "lines": 1
+      },
+      {
+        "text": "smelten versnellen\nKathode",
+        "x": 648,
+        "y": 516,
+        "w": 391,
+        "h": 34,
+        "lines": 2
+      }
+    ]
+  },
+  {
+    "slide_index": 16,
+    "path": "output/slides\\slide_016.png",
+    "start": 162.4,
+    "end": 163.9,
+    "blocks": [
+      {
+        "text": "Cylinder, stang deklagen",
+        "x": 158,
+        "y": 26,
+        "w": 519,
+        "h": 43,
+        "lines": 1
+      },
+      {
+        "text": "Keramische laag,\nTitanium oxides Bron: Griekspoor\nen",
+        "x": 83,
+        "y": 123,
+        "w": 1005,
+        "h": 75,
+        "lines": 3
+      },
+      {
+        "text": "Poec",
+        "x": 130,
+        "y": 213,
+        "w": 66,
+        "h": 23,
+        "lines": 1
+      },
+      {
+        "text": "Werkstuk",
+        "x": 1028,
+        "y": 210,
+        "w": 91,
+        "h": 16,
+        "lines": 1
+      },
+      {
+        "text": "_Nag",
+        "x": 130,
+        "y": 251,
+        "w": 61,
+        "h": 31,
+        "lines": 1
+      },
+      {
+        "text": "Poederinjector\nzi smelten\nversnellen",
+        "x": 560,
+        "y": 244,
+        "w": 419,
+        "h": 76,
+        "lines": 3
+      },
+      {
+        "text": "And\nmen\nLr",
+        "x": 127,
+        "y": 326,
+        "w": 511,
+        "h": 46,
+        "lines": 3
+      },
+      {
+        "text": "HVOF\nspuiten",
+        "x": 332,
+        "y": 424,
+        "w": 168,
+        "h": 26,
+        "lines": 2
+      },
+      {
+        "text": "Inslag deeltjes\nVerbrandingskamer\nwater Waterkoeling eKlaag\nZuurstof",
+        "x": 200,
+        "y": 479,
+        "w": 852,
+        "h": 99,
+        "lines": 4
+      }
+    ]
+  },
+  {
+    "slide_index": 17,
+    "path": "output/slides\\slide_017.png",
+    "start": 163.9,
+    "end": 165.4,
+    "blocks": [
+      {
+        "text": "Cylinder, stang deklagen",
+        "x": 158,
+        "y": 26,
+        "w": 519,
+        "h": 43,
+        "lines": 1
+      },
+      {
+        "text": "Keramische laag,\nAluminium Titanium oxides Bron: Griekspoor\nen\n_Poed",
+        "x": 83,
+        "y": 123,
+        "w": 1005,
+        "h": 113,
+        "lines": 4
+      },
+      {
+        "text": "Werkstuk",
+        "x": 1028,
+        "y": 210,
+        "w": 91,
+        "h": 16,
+        "lines": 1
+      },
+      {
+        "text": "Poederinjector\nNa Poedertoevoer\nHard",
+        "x": 130,
+        "y": 244,
+        "w": 640,
+        "h": 69,
+        "lines": 3
+      },
+      {
+        "text": "ed\nsmelten versnellen",
+        "x": 564,
+        "y": 288,
+        "w": 415,
+        "h": 33,
+        "lines": 2
+      },
+      {
+        "text": "And",
+        "x": 127,
+        "y": 327,
+        "w": 62,
+        "h": 24,
+        "lines": 1
+      },
+      {
+        "text": "HVOF spuiten",
+        "x": 332,
+        "y": 424,
+        "w": 168,
+        "h": 26,
+        "lines": 1
+      },
+      {
+        "text": "Inslag deeltjes\nVerbrandingskamer\nZuurstof",
+        "x": 201,
+        "y": 479,
+        "w": 814,
+        "h": 93,
+        "lines": 3
+      },
+      {
+        "text": "Waterkoeling eklaag",
+        "x": 766,
+        "y": 539,
+        "w": 286,
+        "h": 33,
+        "lines": 1
+      }
+    ]
+  },
+  {
+    "slide_index": 18,
+    "path": "output/slides\\slide_018.png",
+    "start": 165.4,
+    "end": 166.933,
+    "blocks": [
+      {
+        "text": "Cylinder, stang deklagen",
+        "x": 158,
+        "y": 26,
+        "w": 519,
+        "h": 43,
+        "lines": 1
+      },
+      {
+        "text": "Keramische laag,\nAluminium Titanium oxides Bron: Griekspoor\nen\n_Poed",
+        "x": 83,
+        "y": 123,
+        "w": 1005,
+        "h": 113,
+        "lines": 4
+      },
+      {
+        "text": "Werkstuk\nPoederinjector\nEn\nHard",
+        "x": 130,
+        "y": 210,
+        "w": 989,
+        "h": 103,
+        "lines": 4
+      },
+      {
+        "text": "smelten versnellen",
+        "x": 776,
+        "y": 295,
+        "w": 203,
+        "h": 15,
+        "lines": 1
+      },
+      {
+        "text": "And",
+        "x": 128,
+        "y": 327,
+        "w": 61,
+        "h": 24,
+        "lines": 1
+      },
+      {
+        "text": "HVOF spuiten",
+        "x": 332,
+        "y": 424,
+        "w": 168,
+        "h": 26,
+        "lines": 1
+      },
+      {
+        "text": "Inslag deeltjes\nVerbrandingskamer\nZuurstof water Waterkoeling eklaag",
+        "x": 201,
+        "y": 479,
+        "w": 851,
+        "h": 99,
+        "lines": 3
+      }
+    ]
+  },
+  {
+    "slide_index": 19,
+    "path": "output/slides\\slide_019.png",
+    "start": 166.933,
+    "end": 168.433,
+    "blocks": [
+      {
+        "text": "Cylinder, stang deklagen",
+        "x": 158,
+        "y": 26,
+        "w": 519,
+        "h": 43,
+        "lines": 1
+      },
+      {
+        "text": "Keramische laag,\nAluminium Titanium oxides\nen",
+        "x": 83,
+        "y": 123,
+        "w": 533,
+        "h": 74,
+        "lines": 3
+      },
+      {
+        "text": "Poedertoevoer",
+        "x": 1029,
+        "y": 173,
+        "w": 153,
+        "h": 29,
+        "lines": 1
+      },
+      {
+        "text": "Poeder hoge temperatuur\nporeus vrij\nslijtvaste laag\nAnder type afdichtingen",
+        "x": 127,
+        "y": 212,
+        "w": 432,
+        "h": 147,
+        "lines": 4
+      },
+      {
+        "text": "Beschermgas\nSubstraat",
+        "x": 657,
+        "y": 479,
+        "w": 497,
+        "h": 45,
+        "lines": 2
+      }
+    ]
+  },
+  {
+    "slide_index": 20,
+    "path": "output/slides\\slide_020.png",
+    "start": 168.433,
+    "end": 169.933,
+    "blocks": [
+      {
+        "text": "Cylinder, stang deklagen",
+        "x": 158,
+        "y": 26,
+        "w": 519,
+        "h": 43,
+        "lines": 1
+      },
+      {
+        "text": "Keramische laag,\nAluminium Titanium oxides\nen",
+        "x": 83,
+        "y": 123,
+        "w": 533,
+        "h": 74,
+        "lines": 3
+      },
+      {
+        "text": "Poedertoevoer",
+        "x": 1029,
+        "y": 173,
+        "w": 153,
+        "h": 29,
+        "lines": 1
+      },
+      {
+        "text": "Poeder hoge temperatuur\nporeus vrij\nslijtvaste laag\ntype afdichtingen",
+        "x": 130,
+        "y": 212,
+        "w": 429,
+        "h": 147,
+        "lines": 4
+      },
+      {
+        "text": "Beschermgas\nSubstraat",
+        "x": 661,
+        "y": 475,
+        "w": 493,
+        "h": 49,
+        "lines": 2
+      }
+    ]
+  },
+  {
+    "slide_index": 21,
+    "path": "output/slides\\slide_021.png",
+    "start": 169.933,
+    "end": 171.433,
+    "blocks": [
+      {
+        "text": "Cylinder, stang deklagen",
+        "x": 158,
+        "y": 26,
+        "w": 519,
+        "h": 43,
+        "lines": 1
+      },
+      {
+        "text": "Keramische laag,\nAluminium Titanium oxides\nen",
+        "x": 83,
+        "y": 123,
+        "w": 533,
+        "h": 74,
+        "lines": 3
+      },
+      {
+        "text": "Poedertoevoer",
+        "x": 1029,
+        "y": 173,
+        "w": 153,
+        "h": 29,
+        "lines": 1
+      },
+      {
+        "text": "Poeder hoge temperatuur\nporeus vrij\nHarde slijtvaste laag\nAnder type afdichtingen",
+        "x": 128,
+        "y": 212,
+        "w": 431,
+        "h": 147,
+        "lines": 4
+      },
+      {
+        "text": "Beschermgas\nSubstraat",
+        "x": 661,
+        "y": 475,
+        "w": 493,
+        "h": 49,
+        "lines": 2
+      }
+    ]
+  },
+  {
+    "slide_index": 22,
+    "path": "output/slides\\slide_022.png",
+    "start": 171.433,
+    "end": 200.433,
+    "blocks": [
+      {
+        "text": "Cylinder, stang deklagen",
+        "x": 158,
+        "y": 26,
+        "w": 519,
+        "h": 43,
+        "lines": 1
+      },
+      {
+        "text": "Keramische laag,\nAluminium Titanium oxides\nen\nPoeder hoge temperatuur\nNagenoeg poreus vrij\nslijtvaste laag\nAnder type afdichtingen",
+        "x": 83,
+        "y": 123,
+        "w": 533,
+        "h": 236,
+        "lines": 7
+      }
+    ]
+  },
+  {
+    "slide_index": 23,
+    "path": "output/slides\\slide_023.png",
+    "start": 200.433,
+    "end": 210.067,
+    "blocks": [
+      {
+        "text": "Cylinder, stang deklagen",
+        "x": 158,
+        "y": 26,
+        "w": 519,
+        "h": 43,
+        "lines": 1
+      },
+      {
+        "text": "Keramische laag,\nAluminium Titanium oxides\nen\nPoeder hoge temperatuur\nporeus vrij\nHarde slijtvaste laag\nAnder type afdichtingen",
+        "x": 83,
+        "y": 123,
+        "w": 533,
+        "h": 236,
+        "lines": 7
+      },
+      {
+        "text": "Metallische laag,\n_Roestvaste materialen\ncladding of oplassen\nLaser\n_100% poreus vrij",
+        "x": 75,
+        "y": 408,
+        "w": 462,
+        "h": 159,
+        "lines": 5
+      }
+    ]
+  },
+  {
+    "slide_index": 24,
+    "path": "output/slides\\slide_024.png",
+    "start": 210.067,
+    "end": 211.567,
+    "blocks": [
+      {
+        "text": "Cylinder, stang deklagen",
+        "x": 158,
+        "y": 26,
+        "w": 519,
+        "h": 43,
+        "lines": 1
+      },
+      {
+        "text": "Keramische laag,\nTitanium oxides\nen",
+        "x": 83,
+        "y": 123,
+        "w": 533,
+        "h": 74,
+        "lines": 3
+      },
+      {
+        "text": "Bron: Hunger",
+        "x": 1027,
+        "y": 171,
+        "w": 174,
+        "h": 26,
+        "lines": 1
+      },
+      {
+        "text": "temperatuur\nPoeder hoge",
+        "x": 130,
+        "y": 208,
+        "w": 429,
+        "h": 51,
+        "lines": 2
+      },
+      {
+        "text": "piston rod after coating",
+        "x": 867,
+        "y": 226,
+        "w": 327,
+        "h": 31,
+        "lines": 1
+      },
+      {
+        "text": "poreus vrij\nslijtvaste laag\nAnder type",
+        "x": 127,
+        "y": 257,
+        "w": 337,
+        "h": 102,
+        "lines": 3
+      },
+      {
+        "text": "Dd",
+        "x": 736,
+        "y": 349,
+        "w": 50,
+        "h": 9,
+        "lines": 1
+      },
+      {
+        "text": "Metallische laag,\n_Roestvaste\ncladding of\nLaser Assen.\nporeus vrij",
+        "x": 75,
+        "y": 408,
+        "w": 469,
+        "h": 159,
+        "lines": 5
+      }
+    ]
+  },
+  {
+    "slide_index": 25,
+    "path": "output/slides\\slide_025.png",
+    "start": 211.567,
+    "end": 213.067,
+    "blocks": [
+      {
+        "text": "Cylinder, stang deklagen",
+        "x": 158,
+        "y": 26,
+        "w": 519,
+        "h": 43,
+        "lines": 1
+      },
+      {
+        "text": "Keramische laag,\nTitanium oxides\nen",
+        "x": 83,
+        "y": 123,
+        "w": 533,
+        "h": 87,
+        "lines": 3
+      },
+      {
+        "text": "Bron: Hunger",
+        "x": 1027,
+        "y": 171,
+        "w": 174,
+        "h": 26,
+        "lines": 1
+      },
+      {
+        "text": "Poeder hoge ten\nporeusl",
+        "x": 130,
+        "y": 212,
+        "w": 286,
+        "h": 75,
+        "lines": 2
+      },
+      {
+        "text": "iston rod after coating",
+        "x": 887,
+        "y": 224,
+        "w": 309,
+        "h": 34,
+        "lines": 1
+      },
+      {
+        "text": "Nagenoeg",
+        "x": 130,
+        "y": 251,
+        "w": 157,
+        "h": 31,
+        "lines": 1
+      },
+      {
+        "text": "Ander type afdic",
+        "x": 127,
+        "y": 327,
+        "w": 262,
+        "h": 32,
+        "lines": 1
+      },
+      {
+        "text": "Metallische\n_Roestvaste materie,\ncladding of\nporeus vrij",
+        "x": 75,
+        "y": 408,
+        "w": 422,
+        "h": 159,
+        "lines": 4
+      }
+    ]
+  },
+  {
+    "slide_index": 26,
+    "path": "output/slides\\slide_026.png",
+    "start": 213.067,
+    "end": 216.967,
+    "blocks": [
+      {
+        "text": "Cylinder, stang deklagen",
+        "x": 158,
+        "y": 26,
+        "w": 519,
+        "h": 43,
+        "lines": 1
+      },
+      {
+        "text": "Keramische laag,\nTitanium oxides\nen",
+        "x": 83,
+        "y": 123,
+        "w": 533,
+        "h": 87,
+        "lines": 3
+      },
+      {
+        "text": "Bron: Hunger",
+        "x": 1027,
+        "y": 171,
+        "w": 174,
+        "h": 26,
+        "lines": 1
+      },
+      {
+        "text": "ie\nporeus",
+        "x": 298,
+        "y": 227,
+        "w": 216,
+        "h": 59,
+        "lines": 2
+      },
+      {
+        "text": "SA",
+        "x": 493,
+        "y": 319,
+        "w": 122,
+        "h": 43,
+        "lines": 1
+      },
+      {
+        "text": "Metallische\nZi\ncladding of Zl\nLaser\nporeus\n_100% vrij",
+        "x": 75,
+        "y": 408,
+        "w": 501,
+        "h": 163,
+        "lines": 6
+      }
+    ]
+  },
+  {
+    "slide_index": 27,
+    "path": "output/slides\\slide_027.png",
+    "start": 216.967,
+    "end": 229.0,
+    "blocks": [
+      {
+        "text": "Cylinder, stang deklagen",
+        "x": 158,
+        "y": 26,
+        "w": 519,
+        "h": 43,
+        "lines": 1
+      },
+      {
+        "text": "Keramische laag,\nAluminium Titanium oxides\nen\nPoeder hoge temperatuur\nporeus vrij\nslijtvaste laag\nAnder type afdichtingen",
+        "x": 83,
+        "y": 123,
+        "w": 533,
+        "h": 236,
+        "lines": 7
+      },
+      {
+        "text": "Metallische laag,\n_Roestvaste materialen\ncladding of oplassen\nLaser\n_100% poreus vrij",
+        "x": 75,
+        "y": 408,
+        "w": 462,
+        "h": 159,
+        "lines": 5
+      }
+    ]
+  }
+]

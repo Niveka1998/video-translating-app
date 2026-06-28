@@ -1,0 +1,236 @@
+[
+  {
+    "start": 0.0,
+    "end": 23.88,
+    "original": "The rod of a hydraulic cylinder is typically provided with a rod coating as standard.",
+    "translated": "Die Stange eines Hydraulikzylinders ist typischerweise standardmäßig mit einer Stangenbeschichtung versehen."
+  },
+  {
+    "start": 23.88,
+    "end": 26.92,
+    "original": "This is done for the following reasons.",
+    "translated": "Dies geschieht aus folgenden Gründen."
+  },
+  {
+    "start": 26.92,
+    "end": 35.72,
+    "original": "Good running properties, meaning low friction, preventing leakage in conjunction with the existing rod seal.",
+    "translated": "Gute Laufeigenschaften, d. h. geringe Reibung, Vermeidung von Leckagen in Verbindung mit der vorhandenen Stangendichtung."
+  },
+  {
+    "start": 35.72,
+    "end": 39.64,
+    "original": "Resistance to external influences such as corrosion.",
+    "translated": "Beständigkeit gegen äußere Einflüsse wie Korrosion."
+  },
+  {
+    "start": 39.64,
+    "end": 46.44,
+    "original": "In this part of the module, we will discuss the most common rod coatings.",
+    "translated": "In diesem Teil des Moduls besprechen wir die gängigsten Stabbeschichtungen."
+  },
+  {
+    "start": 46.44,
+    "end": 52.68000000000001,
+    "original": "The traditionally well known and still most commonly used rod coating is the nickel chrome layer.",
+    "translated": "Die traditionell bekannte und immer noch am häufigsten verwendete Stabbeschichtung ist die Nickel-Chrom-Schicht."
+  },
+  {
+    "start": 52.68,
+    "end": 59.04,
+    "original": "First, a relatively soft base nickel layer is applied through a chemical process.",
+    "translated": "Zunächst wird durch einen chemischen Prozess eine relativ weiche Basisnickelschicht aufgebracht."
+  },
+  {
+    "start": 59.04,
+    "end": 63.24,
+    "original": "The purpose of this is to create a layer that is as non-porous as possible",
+    "translated": "Ziel ist es, eine möglichst porenfreie Schicht zu erzeugen"
+  },
+  {
+    "start": 63.24,
+    "end": 69.2,
+    "original": "to prevent salts from penetrating to the base material which could otherwise lead to blistering.",
+    "translated": "um zu verhindern, dass Salze in das Grundmaterial eindringen und sonst zu Blasenbildung führen können."
+  },
+  {
+    "start": 69.2,
+    "end": 75.0,
+    "original": "The thickness of the nickel layer can vary but is often in the order of 60 microns.",
+    "translated": "Die Dicke der Nickelschicht kann variieren, liegt jedoch häufig in der Größenordnung von 60 Mikrometern."
+  },
+  {
+    "start": 75.0,
+    "end": 79.03999999999999,
+    "original": "A second chemical process is required to apply the chrome layer.",
+    "translated": "Zum Aufbringen der Chromschicht ist ein zweiter chemischer Prozess erforderlich."
+  },
+  {
+    "start": 79.03999999999999,
+    "end": 82.16,
+    "original": "Chrome is hard and wear resistant.",
+    "translated": "Chrom ist hart und verschleißfest."
+  },
+  {
+    "start": 82.16,
+    "end": 88.47999999999999,
+    "original": "The thickness of this layer can also vary but is often in the order of 40 microns.",
+    "translated": "Die Dicke dieser Schicht kann ebenfalls variieren, liegt jedoch häufig in der Größenordnung von 40 Mikrometern."
+  },
+  {
+    "start": 88.47999999999999,
+    "end": 92.96,
+    "original": "For this chrome layer, chromium 6 is used as the material.",
+    "translated": "Für diese Chromschicht wird als Material Chrom 6 verwendet."
+  },
+  {
+    "start": 92.96,
+    "end": 98.03999999999999,
+    "original": "Due to the potential negative effects of the chemical processing of this material on human health,",
+    "translated": "Aufgrund der möglichen negativen Auswirkungen der chemischen Verarbeitung dieses Materials auf die menschliche Gesundheit,"
+  },
+  {
+    "start": 98.03999999999999,
+    "end": 104.32,
+    "original": "chromium 6 will eventually be banned in the European Union.",
+    "translated": "Chrom 6 wird irgendwann in der Europäischen Union verboten."
+  },
+  {
+    "start": 104.32,
+    "end": 108.96,
+    "original": "A nickel chrome layer is not 100% free of pores.",
+    "translated": "Eine Nickel-Chrom-Schicht ist nicht 100 % porenfrei."
+  },
+  {
+    "start": 108.96000000000001,
+    "end": 114.52000000000001,
+    "original": "Small holes in the coating allow for example seawater to slowly penetrate to the base material",
+    "translated": "Durch kleine Löcher in der Beschichtung kann beispielsweise Meerwasser langsam bis zum Grundmaterial eindringen"
+  },
+  {
+    "start": 114.52000000000001,
+    "end": 117.68,
+    "original": "which can ultimately result in corrosion.",
+    "translated": "was letztendlich zu Korrosion führen kann."
+  },
+  {
+    "start": 117.68,
+    "end": 121.64000000000001,
+    "original": "For humid environments, particularly in the offshore and dredging industries",
+    "translated": "Für feuchte Umgebungen, insbesondere in der Offshore- und Baggerindustrie"
+  },
+  {
+    "start": 121.64000000000001,
+    "end": 131.08,
+    "original": "but also in the civil industry for locks, other rod coatings have been developed.",
+    "translated": "aber auch im zivilen Bereich für Schlösser wurden andere Stangenbeschichtungen entwickelt."
+  },
+  {
+    "start": 131.08,
+    "end": 135.92000000000002,
+    "original": "The most common alternative coating is based on ceramic material.",
+    "translated": "Die gebräuchlichste alternative Beschichtung basiert auf Keramikmaterial."
+  },
+  {
+    "start": 135.92000000000002,
+    "end": 143.00000000000003,
+    "original": "The ceramic material here consists of powders of aluminium and or titanium oxide.",
+    "translated": "Das keramische Material besteht hier aus Pulvern aus Aluminium- und/oder Titanoxid."
+  },
+  {
+    "start": 143.00000000000003,
+    "end": 149.60000000000002,
+    "original": "The powder is applied to the base material in a layer thickness of approximately 100 to 160 microns",
+    "translated": "Das Pulver wird in einer Schichtdicke von ca. 100 bis 160 Mikrometer auf das Grundmaterial aufgetragen"
+  },
+  {
+    "start": 149.60000000000002,
+    "end": 154.28000000000003,
+    "original": "by introducing the powder into a very hot spray nozzle.",
+    "translated": "durch Einbringen des Pulvers in eine sehr heiße Sprühdüse."
+  },
+  {
+    "start": 154.28000000000003,
+    "end": 158.76000000000002,
+    "original": "Here we show several of these spray nozzle principles.",
+    "translated": "Hier zeigen wir einige dieser Sprühdüsenprinzipien."
+  },
+  {
+    "start": 158.76000000000002,
+    "end": 163.32000000000002,
+    "original": "Plasma spraying.",
+    "translated": "Plasmaspritzen."
+  },
+  {
+    "start": 163.32,
+    "end": 168.23999999999998,
+    "original": "HVOF spraying.",
+    "translated": "HVOF-Spritzen."
+  },
+  {
+    "start": 168.23999999999998,
+    "end": 172.12,
+    "original": "Laser cladding.",
+    "translated": "Laserauftragschweißen."
+  },
+  {
+    "start": 172.12,
+    "end": 178.07999999999998,
+    "original": "After this spraying process, the layer must be sanded.",
+    "translated": "Nach diesem Spritzvorgang muss die Schicht abgeschliffen werden."
+  },
+  {
+    "start": 178.07999999999998,
+    "end": 183.79999999999998,
+    "original": "Because the ceramic layer has a less smooth structure compared to the very smooth chrome layer,",
+    "translated": "Da die Keramikschicht im Vergleich zur sehr glatten Chromschicht eine weniger glatte Struktur aufweist,"
+  },
+  {
+    "start": 183.79999999999998,
+    "end": 187.24,
+    "original": "different types of seals must be used.",
+    "translated": "Es müssen unterschiedliche Arten von Dichtungen verwendet werden."
+  },
+  {
+    "start": 187.24,
+    "end": 193.84,
+    "original": "In practice it has been found that even a ceramic layer is not 100% free of pores",
+    "translated": "In der Praxis hat sich gezeigt, dass auch eine Keramikschicht nicht zu 100 % porenfrei ist"
+  },
+  {
+    "start": 193.84,
+    "end": 197.8,
+    "original": "which means that corrosion can still occur under very severe conditions.",
+    "translated": "Das bedeutet, dass unter sehr schwierigen Bedingungen immer noch Korrosion auftreten kann."
+  },
+  {
+    "start": 197.8,
+    "end": 205.88,
+    "original": "To achieve 100% pore-free protection it is also possible to apply a metallic stainless layer to the rod.",
+    "translated": "Um einen 100 % porenfreien Schutz zu erreichen, ist es auch möglich, den Stab mit einer metallischen Edelstahlschicht zu versehen."
+  },
+  {
+    "start": 205.88,
+    "end": 212.28,
+    "original": "Here too a metal layer in powder form is used but this time in a type of welding process",
+    "translated": "Auch hier wird eine Metallschicht in Pulverform verwendet, diesmal jedoch in einer Art Schweißverfahren"
+  },
+  {
+    "start": 212.36,
+    "end": 218.36,
+    "original": "that creates a relatively thick top layer with a significant amount of heat input.",
+    "translated": "Dadurch entsteht eine relativ dicke Deckschicht mit erheblichem Wärmeeintrag."
+  },
+  {
+    "start": 218.36,
+    "end": 222.28,
+    "original": "The stainless layer can also be applied using laser cladding.",
+    "translated": "Die Edelstahlschicht kann auch mittels Laserauftragschweißen aufgebracht werden."
+  },
+  {
+    "start": 222.28,
+    "end": 228.96,
+    "original": "In this case only layers of about 300 microns are needed with much less heat input.",
+    "translated": "In diesem Fall sind nur Schichten von etwa 300 Mikrometern bei deutlich geringerem Wärmeeintrag erforderlich."
+  }
+]
