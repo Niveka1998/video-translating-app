@@ -18,7 +18,7 @@ INPUT_JSON = "output/slides/ocr_blocks.json"
 OUTPUT_JSON = "output/slides/blocks_translated.json"
 
 SOURCE_LANG = "nl"    # Dutch
-TARGET_LANG = "de"    # Change to any target: "fr", "es", "ar", "zh-CN", etc.
+TARGET_LANG = "es"    # Change to any target: "fr", "es", "ar", "zh-CN", etc.
 
 DELAY = 0.3           # seconds between API calls to avoid rate limiting
 

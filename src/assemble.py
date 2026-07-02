@@ -1,33 +1,45 @@
 """
 assemble.py
 
-Final assembly: combines redrawn slides + generated audio into a translated video.
+Final assembly: redrawn slides + translated audio + burned-in subtitles → MP4.
 
-Takes:
-  - Original video (for timing reference)
-  - output/slides/translated_frames/  — redrawn slide PNGs
-  - output/slides/timestamps.json     — slide start/end times
-  - output/audio/tts_merged.mp3       — translated audio track
-
-Output:
-  output/final/translated_video.mp4
+Steps:
+  1. Generate SRT from transcript_translated.json
+  2. Create per-slide video clips (redrawn → original fallback)
+  3. Concatenate clips
+  4. Burn subtitles (covers original captions)
+  5. Mix translated audio
+  6. Output final MP4
 """
 
 import json
 import os
 import subprocess
 import shutil
-import cv2
 from pathlib import Path
 
 # --- CONFIG ---
 ORIGINAL_VIDEO    = "input/sample_video.mp4"
 TIMESTAMPS_JSON   = "output/slides/timestamps.json"
 TRANSLATED_FRAMES = "output/slides/translated_frames"
+ORIGINAL_FRAMES   = "output/slides"
 AUDIO_TRACK       = "output/audio/tts_merged.mp3"
+TRANSLATED_JSON   = "output/audio/transcript_translated.json"
 OUTPUT_DIR        = "output/final"
 OUTPUT_VIDEO      = f"{OUTPUT_DIR}/translated_video.mp4"
 TEMP_DIR          = "output/final/temp"
+SRT_PATH          = f"{OUTPUT_DIR}/subtitles.srt"
+
+SUBTITLE_STYLE = (
+    "FontName=Arial,"
+    "FontSize=14,"
+    "PrimaryColour=&H00FFFFFF,"
+    "OutlineColour=&H00000000,"
+    "BackColour=&H80000000,"
+    "Bold=1,"
+    "Alignment=2,"
+    "MarginV=20"
+)
 # --------------
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
@@ -37,325 +49,238 @@ print("=" * 60)
 print("ASSEMBLING FINAL VIDEO")
 print("=" * 60)
 
-# Load timestamps
-try:
-    with open(TIMESTAMPS_JSON, "r") as f:
-        slides = json.load(f)
-    print(f"✅ Loaded {len(slides)} slide segments\n")
-except FileNotFoundError:
-    print(f"❌ Timestamps file not found: {TIMESTAMPS_JSON}")
-    print("   Using default 3-second per slide")
-    # Create default timestamps from available slides
-    slide_files = sorted([f for f in os.listdir(TRANSLATED_FRAMES) if f.endswith('.png')])
-    slides = []
-    for i, f in enumerate(slide_files):
-        slides.append({
-            "slide_index": i,
-            "start": i * 3.0,
-            "end": (i + 1) * 3.0,
-            "path": os.path.join(TRANSLATED_FRAMES, f)
-        })
-    print(f"   Generated {len(slides)} default slides\n")
 
-# ── STEP 1: Get original video dimensions ────────────────────────────────────
+# ── STEP 1: Generate SRT ─────────────────────────────────────────────────────
 
-try:
-    result = subprocess.run([
-        "ffprobe", "-v", "error",
-        "-select_streams", "v:0",
-        "-show_entries", "stream=width,height,r_frame_rate",
-        "-of", "csv=p=0",
-        ORIGINAL_VIDEO
-    ], capture_output=True, text=True, timeout=10)
+def srt_time(s):
+    h, rem = divmod(s, 3600)
+    m, sec = divmod(rem, 60)
+    ms = int((sec - int(sec)) * 1000)
+    return f"{int(h):02d}:{int(m):02d}:{int(sec):02d},{ms:03d}"
 
-    if result.returncode != 0 or not result.stdout.strip():
-        print("⚠️  ffprobe failed, using default 1280x720 25fps")
-        width, height, fps = 1280, 720, 25
-    else:
-        parts = result.stdout.strip().split(",")
-        width = int(parts[0])
-        height = int(parts[1])
-        # fps can be fraction like "25/1"
-        fps_parts = parts[2].split("/")
-        fps = int(fps_parts[0]) / int(fps_parts[1]) if len(fps_parts) == 2 else float(fps_parts[0])
-        print(f"✅ Video dimensions: {width}x{height} @ {fps:.2f}fps\n")
-except Exception as e:
-    print(f"⚠️  Error getting video info: {e}")
-    print("   Using default 1280x720 25fps")
+print("\n[1/6] Generating subtitles...")
+
+srt_path_obj = None
+if Path(TRANSLATED_JSON).exists():
+    with open(TRANSLATED_JSON, "r", encoding="utf-8") as f:
+        transcript = json.load(f)
+
+    count = 0
+    with open(SRT_PATH, "w", encoding="utf-8") as f:
+        for i, seg in enumerate(transcript):
+            text = seg.get("translated", "").strip()
+            if not text:
+                continue
+            f.write(f"{count+1}\n{srt_time(seg['start'])} --> {srt_time(seg['end'])}\n{text}\n\n")
+            count += 1
+
+    srt_path_obj = Path(SRT_PATH)
+    print(f"  SRT → {SRT_PATH} ({count} entries)")
+else:
+    print(f"  WARNING: {TRANSLATED_JSON} not found — subtitles skipped")
+
+
+# ── STEP 2: Video dimensions ─────────────────────────────────────────────────
+
+print("\n[2/6] Reading video info...")
+
+result = subprocess.run([
+    "ffprobe", "-v", "error",
+    "-select_streams", "v:0",
+    "-show_entries", "stream=width,height,r_frame_rate",
+    "-of", "csv=p=0",
+    ORIGINAL_VIDEO
+], capture_output=True, text=True)
+
+if result.returncode != 0 or not result.stdout.strip():
     width, height, fps = 1280, 720, 25
+    print("  ffprobe failed — using 1280x720 @ 25fps")
+else:
+    parts = result.stdout.strip().split(",")
+    width = int(parts[0])
+    height = int(parts[1])
+    num, den = parts[2].split("/")
+    fps = int(num) / int(den)
+    print(f"  {width}x{height} @ {fps:.2f}fps")
 
-# ── STEP 2: Create a video clip per slide ────────────────────────────────────
 
-clip_list_path = os.path.join(TEMP_DIR, "clips.txt")
+# ── STEP 3: Create per-slide clips ───────────────────────────────────────────
+
+print("\n[3/6] Creating slide clips...")
+
+with open(TIMESTAMPS_JSON, "r") as f:
+    slides = json.load(f)
+
 clip_paths = []
 
-# Check if translated frames exist
-if not os.path.exists(TRANSLATED_FRAMES):
-    print(f"❌ Translated frames directory not found: {TRANSLATED_FRAMES}")
-    exit(1)
-
-available_frames = set(os.listdir(TRANSLATED_FRAMES))
-print(f"📸 Found {len(available_frames)} frames in {TRANSLATED_FRAMES}")
-
 for slide in slides:
-    idx = slide.get("slide_index", 0)
-    start = slide.get("start", idx * 3.0)
-    end = slide.get("end", (idx + 1) * 3.0)
-    duration = round(end - start, 3)
-
-    # Ensure minimum duration
+    idx      = slide["slide_index"]
+    duration = round(slide["end"] - slide["start"], 3)
     if duration < 0.5:
         duration = 0.5
-        print(f"  ⚠️  Slide {idx:03d}: duration too short, using 0.5s")
 
-    # Find the redrawn frame
-    frame_name = None
-    possible_names = [
-        f"slide_{idx:03d}.png",
-        f"slide_{idx:04d}.png",
-        f"slide_{idx}_redrawn.png",
-        f"slide_{idx:03d}_redrawn.png",
-        f"slide_{idx:04d}_redrawn.png"
+    frame_name = f"slide_{idx:03d}.png"
+
+    # Priority: redrawn → original slides folder → path in timestamps.json
+    candidates = [
+        Path(TRANSLATED_FRAMES) / frame_name,
+        Path(ORIGINAL_FRAMES) / frame_name,
+        Path(slide.get("path", "")),
     ]
+    frame_path = next((p for p in candidates if p.exists()), None)
 
-    for name in possible_names:
-        if name in available_frames:
-            frame_name = name
-            break
-
-    # If not found, try to find any frame with this index
-    if not frame_name:
-        for f in available_frames:
-            if f"slide_{idx}" in f or f"slide_{idx:02d}" in f or f"slide_{idx:03d}" in f:
-                if f.endswith('.png'):
-                    frame_name = f
-                    break
-
-    if not frame_name:
-        print(f"  ⚠️  Slide {idx:03d}: no frame found, skipping")
+    if frame_path is None:
+        print(f"  Slide {idx:03d}: no frame found — skipping")
         continue
 
-    frame_path = os.path.join(TRANSLATED_FRAMES, frame_name)
+    source = "redrawn" if str(frame_path).startswith(TRANSLATED_FRAMES) else "original"
+    print(f"  Slide {idx:03d}: {duration:.2f}s ({source})")
 
-    # Verify the frame exists
-    if not os.path.exists(frame_path):
-        print(f"  ❌ Slide {idx:03d}: frame not found at {frame_path}")
-        continue
-
-    print(f"  Slide {idx:03d}: {duration:.2f}s → {frame_name}")
-
-    clip_path = os.path.join(TEMP_DIR, f"clip_{idx:03d}.mp4")
-
-    # Create a video clip from static image - using simpler approach
-    try:
-        # First, try the simple approach
-        cmd = [
-            "ffmpeg", "-y",
-            "-loop", "1",
-            "-i", frame_path,
-            "-t", str(duration),
-            "-vf", f"scale={width}:{height}:force_original_aspect_ratio=decrease,pad={width}:{height}:(ow-iw)/2:(oh-ih)/2:color=black",
-            "-r", str(fps),
-            "-c:v", "libx264",
-            "-pix_fmt", "yuv420p",
-            "-preset", "fast",
-            clip_path
-        ]
-        result = subprocess.run(cmd, capture_output=True, text=True, timeout=30)
-
-        if result.returncode != 0 or not os.path.exists(clip_path) or os.path.getsize(clip_path) == 0:
-            print(f"  ⚠️  FFmpeg failed for slide {idx}, trying alternative...")
-            # Alternative: use image2pipe
-            cmd2 = [
-                "ffmpeg", "-y",
-                "-framerate", str(fps),
-                "-loop", "1",
-                "-i", frame_path,
-                "-t", str(duration),
-                "-c:v", "libx264",
-                "-pix_fmt", "yuv420p",
-                "-preset", "fast",
-                clip_path
-            ]
-            result = subprocess.run(cmd2, capture_output=True, text=True, timeout=30)
-
-            if result.returncode != 0:
-                print(f"  ❌ Error creating clip for slide {idx}")
-                continue
-
-        if os.path.exists(clip_path) and os.path.getsize(clip_path) > 0:
-            clip_paths.append(clip_path)
-        else:
-            print(f"  ❌ Clip file empty or missing for slide {idx}")
-
-    except subprocess.TimeoutExpired:
-        print(f"  ⏱️  Timeout creating clip for slide {idx}")
-        continue
-    except Exception as e:
-        print(f"  ❌ Unexpected error for slide {idx}: {e}")
-        continue
-
-if not clip_paths:
-    print("❌ No clips generated. Check that translated_frames exist.")
-    print("   Available frames:", available_frames)
-    print("   Slides:", [s.get("slide_index") for s in slides])
-    exit(1)
-
-print(f"\n✅ Created {len(clip_paths)} clips")
-
-# ── STEP 3: Concatenate all clips ────────────────────────────────────────────
-
-print("\nConcatenating clips...")
-
-with open(clip_list_path, "w") as f:
-    for clip_path in clip_paths:
-        # Use Windows path format
-        abs_path = os.path.abspath(clip_path).replace("\\", "/")
-        f.write(f"file '{abs_path}'\n")
-
-silent_video = os.path.join(TEMP_DIR, "silent_video.mp4")
-
-# Try concat demuxer first
-cmd = [
-    "ffmpeg", "-y",
-    "-f", "concat",
-    "-safe", "0",
-    "-i", clip_list_path,
-    "-c", "copy",
-    silent_video
-]
-result = subprocess.run(cmd, capture_output=True, text=True, timeout=60)
-
-if result.returncode != 0 or not os.path.exists(silent_video) or os.path.getsize(silent_video) == 0:
-    print("⚠️  Concat demuxer failed, trying concat filter...")
-    # Try concat filter instead
-    filter_inputs = []
-    for i, clip_path in enumerate(clip_paths):
-        filter_inputs.extend(["-i", clip_path])
-
-    filter_str = f"concat=n={len(clip_paths)}:v=1:a=0"
-    cmd2 = [
-        "ffmpeg", "-y"
-    ] + filter_inputs + [
-        "-filter_complex", filter_str,
+    clip_path = Path(TEMP_DIR) / f"clip_{idx:03d}.mp4"
+    cmd = [
+        "ffmpeg", "-y",
+        "-loop", "1",
+        "-i", str(frame_path),
+        "-t", str(duration),
+        "-vf", (
+            f"scale={width}:{height}:force_original_aspect_ratio=decrease,"
+            f"pad={width}:{height}:(ow-iw)/2:(oh-ih)/2:color=black"
+        ),
+        "-r", str(fps),
         "-c:v", "libx264",
         "-pix_fmt", "yuv420p",
         "-preset", "fast",
-        silent_video
+        str(clip_path)
     ]
-    result = subprocess.run(cmd2, capture_output=True, text=True, timeout=120)
-
+    result = subprocess.run(cmd, capture_output=True, text=True)
     if result.returncode != 0:
-        print("❌ Error concatenating clips:")
-        print(result.stderr[-500:] if result.stderr else "Unknown error")
-        exit(1)
+        print(f"    ERROR: {result.stderr[-150:]}")
+        continue
+    clip_paths.append(clip_path)
 
-if not os.path.exists(silent_video) or os.path.getsize(silent_video) == 0:
-    print("❌ Silent video creation failed")
+if not clip_paths:
+    print("ERROR: No clips generated.")
     exit(1)
 
-print(f"✅ Silent video created → {silent_video}")
+print(f"\n  Created {len(clip_paths)} clips")
 
-# ── STEP 4: Mix in translated audio ─────────────────────────────────────────
 
-print("\nMixing in translated audio...")
+# ── STEP 4: Concatenate ──────────────────────────────────────────────────────
+
+print("\n[4/6] Concatenating clips...")
+
+# Write clip list with forward slashes (Windows ffmpeg needs this)
+clip_list = Path(TEMP_DIR) / "clips.txt"
+with open(clip_list, "w", encoding="utf-8") as f:
+    for cp in clip_paths:
+        safe_path = str(cp.resolve()).replace("\\", "/")
+        f.write(f"file '{safe_path}'\n")
+
+silent_video = Path(TEMP_DIR) / "silent_video.mp4"
+result = subprocess.run([
+    "ffmpeg", "-y",
+    "-f", "concat",
+    "-safe", "0",
+    "-i", str(clip_list),
+    "-c", "copy",
+    str(silent_video)
+], capture_output=True, text=True)
+
+if result.returncode != 0:
+    print("  Concat copy failed — re-encoding...")
+    # Fallback: use concat filter with re-encode
+    inputs = []
+    for cp in clip_paths:
+        inputs += ["-i", str(cp)]
+    n = len(clip_paths)
+    result = subprocess.run([
+        "ffmpeg", "-y",
+        *inputs,
+        "-filter_complex", f"concat=n={n}:v=1:a=0[v]",
+        "-map", "[v]",
+        "-c:v", "libx264",
+        "-pix_fmt", "yuv420p",
+        "-preset", "fast",
+        str(silent_video)
+    ], capture_output=True, text=True)
+
+    if result.returncode != 0:
+        print("ERROR concatenating:")
+        print(result.stderr[-400:])
+        exit(1)
+
+print(f"  Silent video → {silent_video}")
+
+
+# ── STEP 5: Burn subtitles ───────────────────────────────────────────────────
+
+subbed_video = silent_video
+
+if srt_path_obj and srt_path_obj.exists():
+    print("\n[5/6] Burning subtitles...")
+    subbed_video = Path(TEMP_DIR) / "subbed_video.mp4"
+
+    # Windows path escaping for ffmpeg subtitles filter
+    srt_escaped = (
+        str(srt_path_obj.resolve())
+        .replace("\\", "/")
+        .replace(":", "\\:")
+    )
+
+    result = subprocess.run([
+        "ffmpeg", "-y",
+        "-i", str(silent_video),
+        "-vf", f"subtitles='{srt_escaped}':force_style='{SUBTITLE_STYLE}'",
+        "-c:v", "libx264",
+        "-preset", "fast",
+        "-pix_fmt", "yuv420p",
+        str(subbed_video)
+    ], capture_output=True, text=True)
+
+    if result.returncode != 0:
+        print(f"  WARNING: subtitle burn failed — continuing without")
+        print(f"  {result.stderr[-300:]}")
+        subbed_video = silent_video
+    else:
+        print(f"  Subtitles burned → {subbed_video}")
+else:
+    print("\n[5/6] No SRT — skipping subtitle burn")
+
+
+# ── STEP 6: Mix audio ────────────────────────────────────────────────────────
+
+print("\n[6/6] Mixing audio...")
 
 if not Path(AUDIO_TRACK).exists():
-    print(f"⚠️  Audio track not found at {AUDIO_TRACK}")
-    print("   Using silent video only...")
-    # Verify silent video has video stream
+    print(f"  WARNING: No audio at {AUDIO_TRACK} — saving without audio")
+    shutil.copy(str(subbed_video), OUTPUT_VIDEO)
+else:
     result = subprocess.run([
-        "ffprobe", "-v", "error", "-select_streams", "v:0",
-        "-show_entries", "stream=codec_type", "-of", "csv=p=0",
-        silent_video
+        "ffmpeg", "-y",
+        "-i", str(subbed_video),
+        "-i", AUDIO_TRACK,
+        "-map", "0:v:0",
+        "-map", "1:a:0",
+        "-c:v", "copy",
+        "-c:a", "aac",
+        "-b:a", "192k",
+        "-shortest",
+        OUTPUT_VIDEO
     ], capture_output=True, text=True)
 
-    if "video" in result.stdout:
-        shutil.copy(silent_video, OUTPUT_VIDEO)
-        print(f"✅ Video copied to {OUTPUT_VIDEO}")
-    else:
-        print("❌ Silent video has no video stream")
+    if result.returncode != 0:
+        print("  ERROR mixing audio:")
+        print(result.stderr[-400:])
         exit(1)
-else:
-    # Verify audio file exists and is valid
-    result = subprocess.run([
-        "ffprobe", "-v", "error", "-select_streams", "a:0",
-        "-show_entries", "stream=codec_type", "-of", "csv=p=0",
-        AUDIO_TRACK
-    ], capture_output=True, text=True)
 
-    if "audio" not in result.stdout:
-        print(f"⚠️  Audio file {AUDIO_TRACK} doesn't seem valid")
-        print("   Proceeding without audio...")
-        shutil.copy(silent_video, OUTPUT_VIDEO)
-    else:
-        # Verify silent video has video stream
-        result = subprocess.run([
-            "ffprobe", "-v", "error", "-select_streams", "v:0",
-            "-show_entries", "stream=codec_type", "-of", "csv=p=0",
-            silent_video
-        ], capture_output=True, text=True)
-
-        if "video" not in result.stdout:
-            print("❌ Silent video has no video stream")
-            exit(1)
-
-        cmd = [
-            "ffmpeg", "-y",
-            "-i", silent_video,
-            "-i", AUDIO_TRACK,
-            "-map", "0:v:0",
-            "-map", "1:a:0",
-            "-c:v", "copy",
-            "-c:a", "aac",
-            "-b:a", "192k",
-            "-shortest",
-            OUTPUT_VIDEO
-        ]
-        result = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
-
-        if result.returncode != 0:
-            print("⚠️  Error mixing audio, trying alternative...")
-            # Alternative: re-encode both
-            cmd2 = [
-                "ffmpeg", "-y",
-                "-i", silent_video,
-                "-i", AUDIO_TRACK,
-                "-c:v", "libx264",
-                "-c:a", "aac",
-                "-b:a", "192k",
-                "-shortest",
-                OUTPUT_VIDEO
-            ]
-            result = subprocess.run(cmd2, capture_output=True, text=True, timeout=120)
-
-            if result.returncode != 0:
-                print("❌ Error mixing audio:")
-                print(result.stderr[-500:] if result.stderr else "Unknown error")
-                # Fallback: copy video only
-                print("   Falling back to video only...")
-                shutil.copy(silent_video, OUTPUT_VIDEO)
-
-# ── STEP 5: Verify output ───────────────────────────────────────────────────
-
-if os.path.exists(OUTPUT_VIDEO) and os.path.getsize(OUTPUT_VIDEO) > 0:
-    print(f"\n✅ Final video saved → {OUTPUT_VIDEO}")
-    print(f"   Size: {os.path.getsize(OUTPUT_VIDEO) / (1024*1024):.2f} MB")
-else:
-    print(f"\n❌ Failed to create output video at {OUTPUT_VIDEO}")
-
-# ── STEP 6: Cleanup temp files ───────────────────────────────────────────────
+size_mb = Path(OUTPUT_VIDEO).stat().st_size / (1024 * 1024) if Path(OUTPUT_VIDEO).exists() else 0
 
 print("\nCleaning up temp files...")
-try:
-    shutil.rmtree(TEMP_DIR, ignore_errors=True)
-except:
-    pass
+shutil.rmtree(TEMP_DIR, ignore_errors=True)
 
 print("\n" + "=" * 60)
 print("ASSEMBLY COMPLETE")
-if os.path.exists(OUTPUT_VIDEO):
-    print(f"  Output: {os.path.abspath(OUTPUT_VIDEO)}")
-else:
-    print("  ❌ Output file not created")
+print(f"  Output:    {os.path.abspath(OUTPUT_VIDEO)}")
+print(f"  Size:      {size_mb:.1f} MB")
+print(f"  Subtitles: {os.path.abspath(SRT_PATH) if srt_path_obj else 'none'}")
 print("=" * 60)

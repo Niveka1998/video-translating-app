@@ -25,7 +25,7 @@ OUTPUT_DIR        = Path("output/slides/translated_frames")
 MIN_CONF          = 40
 INPAINT_PAD       = 6
 INPAINT_RADIUS    = 15
-FONT_PATH         = "C:/Windows/Fonts/arial.ttf"
+FONT_PATH = os.environ.get("VIDLOC_FONT", "fonts/NotoSans-VariableFont_wdth,wght.ttf")
 DEFAULT_FONT_SIZE = 28   # starting font size — will shrink if needed
 MIN_FONT_SIZE     = 10
 # ──────────────────────────────────────────────────────────────────────────────

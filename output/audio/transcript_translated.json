@@ -3,234 +3,273 @@
     "start": 0.0,
     "end": 23.88,
     "original": "The rod of a hydraulic cylinder is typically provided with a rod coating as standard.",
-    "translated": "Die Stange eines Hydraulikzylinders ist typischerweise standardmäßig mit einer Stangenbeschichtung versehen."
+    "translated": "El vástago de un cilindro hidráulico suele estar provisto de un revestimiento de vástago de serie.",
+    "target_lang": "es"
   },
   {
     "start": 23.88,
     "end": 26.92,
     "original": "This is done for the following reasons.",
-    "translated": "Dies geschieht aus folgenden Gründen."
+    "translated": "Esto se hace por las siguientes razones.",
+    "target_lang": "es"
   },
   {
     "start": 26.92,
     "end": 35.72,
     "original": "Good running properties, meaning low friction, preventing leakage in conjunction with the existing rod seal.",
-    "translated": "Gute Laufeigenschaften, d. h. geringe Reibung, Vermeidung von Leckagen in Verbindung mit der vorhandenen Stangendichtung."
+    "translated": "Buenas propiedades de funcionamiento, lo que significa baja fricción, lo que evita fugas en combinación con la junta de vástago existente.",
+    "target_lang": "es"
   },
   {
     "start": 35.72,
     "end": 39.64,
     "original": "Resistance to external influences such as corrosion.",
-    "translated": "Beständigkeit gegen äußere Einflüsse wie Korrosion."
+    "translated": "Resistencia a influencias externas como la corrosión.",
+    "target_lang": "es"
   },
   {
     "start": 39.64,
     "end": 46.44,
     "original": "In this part of the module, we will discuss the most common rod coatings.",
-    "translated": "In diesem Teil des Moduls besprechen wir die gängigsten Stabbeschichtungen."
+    "translated": "En esta parte del módulo, analizaremos los revestimientos de varillas más comunes.",
+    "target_lang": "es"
   },
   {
     "start": 46.44,
     "end": 52.68000000000001,
     "original": "The traditionally well known and still most commonly used rod coating is the nickel chrome layer.",
-    "translated": "Die traditionell bekannte und immer noch am häufigsten verwendete Stabbeschichtung ist die Nickel-Chrom-Schicht."
+    "translated": "El revestimiento para varillas tradicionalmente conocido y todavía más utilizado es la capa de níquel-cromo.",
+    "target_lang": "es"
   },
   {
     "start": 52.68,
     "end": 59.04,
     "original": "First, a relatively soft base nickel layer is applied through a chemical process.",
-    "translated": "Zunächst wird durch einen chemischen Prozess eine relativ weiche Basisnickelschicht aufgebracht."
+    "translated": "Primero, se aplica una capa de base de níquel relativamente blanda mediante un proceso químico.",
+    "target_lang": "es"
   },
   {
     "start": 59.04,
     "end": 63.24,
     "original": "The purpose of this is to create a layer that is as non-porous as possible",
-    "translated": "Ziel ist es, eine möglichst porenfreie Schicht zu erzeugen"
+    "translated": "El propósito de esto es crear una capa lo menos porosa posible.",
+    "target_lang": "es"
   },
   {
     "start": 63.24,
     "end": 69.2,
     "original": "to prevent salts from penetrating to the base material which could otherwise lead to blistering.",
-    "translated": "um zu verhindern, dass Salze in das Grundmaterial eindringen und sonst zu Blasenbildung führen können."
+    "translated": "para evitar que las sales penetren en el material base, lo que podría provocar la formación de ampollas.",
+    "target_lang": "es"
   },
   {
     "start": 69.2,
     "end": 75.0,
     "original": "The thickness of the nickel layer can vary but is often in the order of 60 microns.",
-    "translated": "Die Dicke der Nickelschicht kann variieren, liegt jedoch häufig in der Größenordnung von 60 Mikrometern."
+    "translated": "El espesor de la capa de níquel puede variar, pero suele ser del orden de 60 micras.",
+    "target_lang": "es"
   },
   {
     "start": 75.0,
     "end": 79.03999999999999,
     "original": "A second chemical process is required to apply the chrome layer.",
-    "translated": "Zum Aufbringen der Chromschicht ist ein zweiter chemischer Prozess erforderlich."
+    "translated": "Se requiere un segundo proceso químico para aplicar la capa de cromo.",
+    "target_lang": "es"
   },
   {
     "start": 79.03999999999999,
     "end": 82.16,
     "original": "Chrome is hard and wear resistant.",
-    "translated": "Chrom ist hart und verschleißfest."
+    "translated": "El cromo es duro y resistente al desgaste.",
+    "target_lang": "es"
   },
   {
     "start": 82.16,
     "end": 88.47999999999999,
     "original": "The thickness of this layer can also vary but is often in the order of 40 microns.",
-    "translated": "Die Dicke dieser Schicht kann ebenfalls variieren, liegt jedoch häufig in der Größenordnung von 40 Mikrometern."
+    "translated": "El espesor de esta capa también puede variar pero suele ser del orden de 40 micrómetros.",
+    "target_lang": "es"
   },
   {
     "start": 88.47999999999999,
     "end": 92.96,
     "original": "For this chrome layer, chromium 6 is used as the material.",
-    "translated": "Für diese Chromschicht wird als Material Chrom 6 verwendet."
+    "translated": "Para esta capa de cromo se utiliza como material cromo 6.",
+    "target_lang": "es"
   },
   {
     "start": 92.96,
     "end": 98.03999999999999,
     "original": "Due to the potential negative effects of the chemical processing of this material on human health,",
-    "translated": "Aufgrund der möglichen negativen Auswirkungen der chemischen Verarbeitung dieses Materials auf die menschliche Gesundheit,"
+    "translated": "Debido a los posibles efectos negativos del procesamiento químico de este material en la salud humana,",
+    "target_lang": "es"
   },
   {
     "start": 98.03999999999999,
     "end": 104.32,
     "original": "chromium 6 will eventually be banned in the European Union.",
-    "translated": "Chrom 6 wird irgendwann in der Europäischen Union verboten."
+    "translated": "El cromo 6 acabará prohibiéndose en la Unión Europea.",
+    "target_lang": "es"
   },
   {
     "start": 104.32,
     "end": 108.96,
     "original": "A nickel chrome layer is not 100% free of pores.",
-    "translated": "Eine Nickel-Chrom-Schicht ist nicht 100 % porenfrei."
+    "translated": "Una capa de níquel-cromo no está 100% libre de poros.",
+    "target_lang": "es"
   },
   {
     "start": 108.96000000000001,
     "end": 114.52000000000001,
     "original": "Small holes in the coating allow for example seawater to slowly penetrate to the base material",
-    "translated": "Durch kleine Löcher in der Beschichtung kann beispielsweise Meerwasser langsam bis zum Grundmaterial eindringen"
+    "translated": "Los pequeños agujeros en el revestimiento permiten, por ejemplo, que el agua de mar penetre lentamente hasta el material base.",
+    "target_lang": "es"
   },
   {
     "start": 114.52000000000001,
     "end": 117.68,
     "original": "which can ultimately result in corrosion.",
-    "translated": "was letztendlich zu Korrosion führen kann."
+    "translated": "lo que en última instancia puede provocar corrosión.",
+    "target_lang": "es"
   },
   {
     "start": 117.68,
     "end": 121.64000000000001,
     "original": "For humid environments, particularly in the offshore and dredging industries",
-    "translated": "Für feuchte Umgebungen, insbesondere in der Offshore- und Baggerindustrie"
+    "translated": "Para ambientes húmedos, particularmente en las industrias offshore y de dragado.",
+    "target_lang": "es"
   },
   {
     "start": 121.64000000000001,
     "end": 131.08,
     "original": "but also in the civil industry for locks, other rod coatings have been developed.",
-    "translated": "aber auch im zivilen Bereich für Schlösser wurden andere Stangenbeschichtungen entwickelt."
+    "translated": "Pero también en la industria civil para cerraduras se han desarrollado otros revestimientos para varillas.",
+    "target_lang": "es"
   },
   {
     "start": 131.08,
     "end": 135.92000000000002,
     "original": "The most common alternative coating is based on ceramic material.",
-    "translated": "Die gebräuchlichste alternative Beschichtung basiert auf Keramikmaterial."
+    "translated": "El revestimiento alternativo más común se basa en material cerámico.",
+    "target_lang": "es"
   },
   {
     "start": 135.92000000000002,
     "end": 143.00000000000003,
     "original": "The ceramic material here consists of powders of aluminium and or titanium oxide.",
-    "translated": "Das keramische Material besteht hier aus Pulvern aus Aluminium- und/oder Titanoxid."
+    "translated": "El material cerámico aquí se compone de polvos de aluminio y/o óxido de titanio.",
+    "target_lang": "es"
   },
   {
     "start": 143.00000000000003,
     "end": 149.60000000000002,
     "original": "The powder is applied to the base material in a layer thickness of approximately 100 to 160 microns",
-    "translated": "Das Pulver wird in einer Schichtdicke von ca. 100 bis 160 Mikrometer auf das Grundmaterial aufgetragen"
+    "translated": "El polvo se aplica sobre el material base en una capa de espesor de aproximadamente 100 a 160 micrones.",
+    "target_lang": "es"
   },
   {
     "start": 149.60000000000002,
     "end": 154.28000000000003,
     "original": "by introducing the powder into a very hot spray nozzle.",
-    "translated": "durch Einbringen des Pulvers in eine sehr heiße Sprühdüse."
+    "translated": "introduciendo el polvo en una boquilla pulverizadora muy caliente.",
+    "target_lang": "es"
   },
   {
     "start": 154.28000000000003,
     "end": 158.76000000000002,
     "original": "Here we show several of these spray nozzle principles.",
-    "translated": "Hier zeigen wir einige dieser Sprühdüsenprinzipien."
+    "translated": "Aquí mostramos varios de estos principios de boquillas rociadoras.",
+    "target_lang": "es"
   },
   {
     "start": 158.76000000000002,
     "end": 163.32000000000002,
     "original": "Plasma spraying.",
-    "translated": "Plasmaspritzen."
+    "translated": "Pulverización con plasma.",
+    "target_lang": "es"
   },
   {
     "start": 163.32,
     "end": 168.23999999999998,
     "original": "HVOF spraying.",
-    "translated": "HVOF-Spritzen."
+    "translated": "Pulverización HVOF.",
+    "target_lang": "es"
   },
   {
     "start": 168.23999999999998,
     "end": 172.12,
     "original": "Laser cladding.",
-    "translated": "Laserauftragschweißen."
+    "translated": "Revestimiento láser.",
+    "target_lang": "es"
   },
   {
     "start": 172.12,
     "end": 178.07999999999998,
     "original": "After this spraying process, the layer must be sanded.",
-    "translated": "Nach diesem Spritzvorgang muss die Schicht abgeschliffen werden."
+    "translated": "Después de este proceso de pulverización, se debe lijar la capa.",
+    "target_lang": "es"
   },
   {
     "start": 178.07999999999998,
     "end": 183.79999999999998,
     "original": "Because the ceramic layer has a less smooth structure compared to the very smooth chrome layer,",
-    "translated": "Da die Keramikschicht im Vergleich zur sehr glatten Chromschicht eine weniger glatte Struktur aufweist,"
+    "translated": "Debido a que la capa cerámica tiene una estructura menos lisa en comparación con la capa de cromo muy lisa,",
+    "target_lang": "es"
   },
   {
     "start": 183.79999999999998,
     "end": 187.24,
     "original": "different types of seals must be used.",
-    "translated": "Es müssen unterschiedliche Arten von Dichtungen verwendet werden."
+    "translated": "Se deben utilizar diferentes tipos de sellos.",
+    "target_lang": "es"
   },
   {
     "start": 187.24,
     "end": 193.84,
     "original": "In practice it has been found that even a ceramic layer is not 100% free of pores",
-    "translated": "In der Praxis hat sich gezeigt, dass auch eine Keramikschicht nicht zu 100 % porenfrei ist"
+    "translated": "In practice it has been found that even a ceramic layer is not 100% free of pores",
+    "target_lang": "es"
   },
   {
     "start": 193.84,
     "end": 197.8,
     "original": "which means that corrosion can still occur under very severe conditions.",
-    "translated": "Das bedeutet, dass unter sehr schwierigen Bedingungen immer noch Korrosion auftreten kann."
+    "translated": "lo que significa que la corrosión aún puede ocurrir en condiciones muy severas.",
+    "target_lang": "es"
   },
   {
     "start": 197.8,
     "end": 205.88,
     "original": "To achieve 100% pore-free protection it is also possible to apply a metallic stainless layer to the rod.",
-    "translated": "Um einen 100 % porenfreien Schutz zu erreichen, ist es auch möglich, den Stab mit einer metallischen Edelstahlschicht zu versehen."
+    "translated": "Para lograr una protección 100% libre de poros, también es posible aplicar una capa metálica de acero inoxidable a la varilla.",
+    "target_lang": "es"
   },
   {
     "start": 205.88,
     "end": 212.28,
     "original": "Here too a metal layer in powder form is used but this time in a type of welding process",
-    "translated": "Auch hier wird eine Metallschicht in Pulverform verwendet, diesmal jedoch in einer Art Schweißverfahren"
+    "translated": "Aquí también se utiliza una capa de metal en forma de polvo pero esta vez en un tipo de proceso de soldadura.",
+    "target_lang": "es"
   },
   {
     "start": 212.36,
     "end": 218.36,
     "original": "that creates a relatively thick top layer with a significant amount of heat input.",
-    "translated": "Dadurch entsteht eine relativ dicke Deckschicht mit erheblichem Wärmeeintrag."
+    "translated": "eso crea una capa superior relativamente gruesa con una cantidad significativa de aporte de calor.",
+    "target_lang": "es"
   },
   {
     "start": 218.36,
     "end": 222.28,
     "original": "The stainless layer can also be applied using laser cladding.",
-    "translated": "Die Edelstahlschicht kann auch mittels Laserauftragschweißen aufgebracht werden."
+    "translated": "La capa de acero inoxidable también se puede aplicar mediante revestimiento láser.",
+    "target_lang": "es"
   },
   {
     "start": 222.28,
     "end": 228.96,
     "original": "In this case only layers of about 300 microns are needed with much less heat input.",
-    "translated": "In diesem Fall sind nur Schichten von etwa 300 Mikrometern bei deutlich geringerem Wärmeeintrag erforderlich."
+    "translated": "En este caso sólo se necesitan capas de unas 300 micras con un aporte de calor mucho menor.",
+    "target_lang": "es"
   }
 ]
